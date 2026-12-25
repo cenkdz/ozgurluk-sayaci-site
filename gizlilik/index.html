@@ -3,151 +3,240 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gizlilik politikası · Özgürlük Sayacı</title>
+<title>Gizlilik politikası - Özgürlük Sayacı</title>
+<meta name="apple-itunes-app" content="app-id=6814148289">
+<link rel="canonical" href="https://ozgurluk.dyoce.com/gizlilik/">
 <link rel="icon" href="../icon.png">
 <style>
-:root { --bg: #f2f2f7; --card: #ffffff; --ink: #1c1c1e; --quiet: #5f5f66; --accent: #1b7f3b; --line: #e3e3e8; }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #000000; --card: #1c1c1e; --ink: #f2f2f7; --quiet: #a9a9b2; --accent: #4cd471; --line: #2c2c2e; }
-}
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 680px; margin: 0 auto; padding: 32px 16px 48px; }
-h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
-h2 { font-size: 20px; margin: 0 0 8px; }
-p, ul { margin: 0 0 12px; }
-ul { padding-left: 22px; }
-section > :last-child { margin-bottom: 0; }
-section { background: var(--card); border-radius: 16px; padding: 20px; margin-bottom: 16px; }
-a { color: var(--accent); }
-.quiet { color: var(--quiet); font-size: 15px; }
-.top { margin-bottom: 24px; }
-hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+:root { color-scheme: light dark; }
+body { max-width: 640px; margin: 32px auto; padding: 0 16px; font: 17px/1.5 -apple-system, system-ui, sans-serif; }
+h1 { font-size: 24px; margin: 0 0 4px; }
+h2 { font-size: 20px; margin: 32px 0 4px; }
+h3 { font-size: 17px; margin: 16px 0 4px; }
+p { margin: 0 0 4px; }
+a { color: inherit; }
 </style>
 </head>
 <body>
-<main>
-  <div class="top">
-    <p class="quiet"><a href="../">Özgürlük Sayacı</a></p>
-    <h1>Gizlilik politikası</h1>
-    <p class="quiet">Son güncelleme: 23 Aralık 2026 · <a href="#english">English</a></p>
-  </div>
-
-  <section>
-    <h2>Kısaca</h2>
-    <p>Uygulamaya girdiğin tarihler ve borç tutarları yalnız telefonunda durur. Bize ya da başka bir sunucuya gönderilmez. Hesap açılmaz; adın, e-postan ya da telefon numaran istenmez.</p>
-    <p>Ücretsiz kullanımda ekranın altında Unity’nin reklam ağı LevelPlay’den bir reklam görünür ve reklam için gereken veriyi Unity ile reklamı veren ağ toplar. Tek seferlik ödemeyi yaptıysan reklam gösterilmez ve reklam isteği gönderilmez.</p>
-  </section>
-
-  <section>
-    <h2>Telefonunda kalanlar</h2>
-    <ul>
-      <li>Hizmet başlangıç ve bitiş tarihin, TL ve döviz borcun, senet ve faiz ayarların.</li>
-      <li>REBUS’tan aldığın ödeme listesi. REBUS’a uygulamanın içinden girersen Millî Eğitim Bakanlığı’nın kendi sayfası açılır ve girişi orada sen yaparsın. Uygulama kullanıcı adını ve şifreni saklamaz, bize göndermez; yalnız Yapılan Ödemeler tablosunu telefonunda okur. Sayfa kapanınca oturum silinir.</li>
-      <li>Yüklediğin ekran görüntüleri. Telefonunda okunur, bir yere gönderilmez ve saklanmaz.</li>
-      <li>Hatırlatma bildirimleri. Telefonun kendisi planlar; bir sunucudan gelmez.</li>
-      <li>Merkez Bankası’ndan indirilen kurlar.</li>
-    </ul>
-    <p>Uygulamayı silince bunların hepsi silinir. Bizde kopyası yoktur.</p>
-  </section>
-
-  <section>
-    <h2>Telefonundan çıkanlar</h2>
-    <p><strong>Kur.</strong> Uygulama, Türkiye Cumhuriyet Merkez Bankası’nın herkese açık kur dosyasını indirir. Bu sırada Merkez Bankası’nın sunucusu, her internet bağlantısında olduğu gibi IP adresini görür. Borç bilgin bu isteğe eklenmez.</p>
-    <p><strong>REBUS.</strong> REBUS’a uygulamanın içinden girersen telefonun doğrudan Millî Eğitim Bakanlığı’nın sitesine (rebus.meb.gov.tr, e-Devlet ile girersen e-Devlet’e) bağlanır; bu siteler IP adresini ve yazdığın giriş bilgilerini kendi sitelerinde olduğu gibi alır. Bu bilgiler bize gelmez. Ekran görüntüsü yolunu seçersen bu bağlantı kurulmaz.</p>
-    <p><strong>Reklam.</strong> Ücretsiz kullanımda Unity LevelPlay çalışır. Unity ve reklamı sunan ağ şunları toplayabilir: IP adresin (yaklaşık konumu çıkarmak için), reklam ağının cihazına verdiği kimlik ile cihaz ve uygulama tanımlayıcıları, cihazın modeli, dili, ekranı ve bağlantı türü, gördüğün ve dokunduğun reklamlar, reklamla ilgili satın alma ve kullanım verisi, performans ve tanılama verisi. Bunları reklam göstermek, ölçmek, hizmeti çalışır tutmak ve sahteciliği önlemek için kullanırlar. Uygulamaya girdiğin borç ve hizmet bilgileri onlara gitmez. Unity bu veriyi en az bu sayfada anlatılan düzeyde korumakla yükümlüdür. Unity bu veriler için kendi adına veri sorumlusudur: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’nin oyuncu ve uygulama kullanıcısı gizlilik politikası</a>.</p>
-    <p><strong>Satın alma.</strong> Tek seferlik ödeme Apple üzerinden yapılır. Kart ve ödeme bilgilerini görmeyiz; Apple yalnız satın almanın yapıldığını uygulamaya bildirir.</p>
-    <p><strong>Destek e-postası.</strong> destek@dyoce.com adresine yazarsan e-posta adresin ve yazdıkların yalnız sana yanıt vermek için kullanılır. Ayarlar’dan yazarsan e-postaya uygulama sürümü, iOS sürümü ve telefon modeli hazır yazılır; göndermeden önce görür, istersen silersin.</p>
-  </section>
-
-  <section>
-    <h2>Reklam izni senin elinde</h2>
-    <ul>
-      <li>Kurulum bitip ana ekran ilk açıldığında uygulama iPhone’un “izlemeye izin ver” sorusunu gösterir. İzin verirsen reklam ağı reklam kimliğini kullanarak sana göre reklam seçebilir. İzin vermezsen reklamlar kişiselleştirilmez.</li>
-      <li>Kararını sonradan iPhone’da Ayarlar › Gizlilik ve Güvenlik › İzleme bölümünden değiştirebilirsin.</li>
-      <li>Uygunsuz bir reklam görürsen uygulamada Ayarlar › Uygunsuz reklamı bildir ile bize yaz.</li>
-      <li>Tek seferlik ödeme reklamı tümüyle kapatır.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Kimler için</h2>
-    <p>Uygulama yetişkinler içindir. 18 yaşından küçüklere yönelik değildir ve onlardan bilerek veri toplanmaz.</p>
-  </section>
-
-  <section>
-    <h2>Hakların</h2>
-    <p>6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 11. maddesi, ve bulunduğun ülkede geçerliyse GDPR, sana verilerine erişme, düzeltilmesini ve silinmesini isteme hakkı verir. Bizde tuttuğumuz tek veri, bize yazdıysan e-postandır; silinmesini istemek için aynı adrese yazman yeter. Reklam verileri için Unity’ye, satın alma kayıtları için Apple’a başvurabilirsin.</p>
-  </section>
-
-  <section>
-    <h2>Sorumlu ve iletişim</h2>
-    <p>Uygulamanın geliştiricisi Cenk Dönmez’dir. Soruların için: <a href="mailto:destek@dyoce.com">destek@dyoce.com</a></p>
-    <p class="quiet">Bu sayfa değişirse üstteki tarih değişir. Uygulama resmî bir hesap aracı değildir ve Millî Eğitim Bakanlığı ile bağı yoktur.</p>
-  </section>
-
-  <hr>
-
-  <div lang="en">
-
-  <div class="top" id="english">
-    <h1>Privacy policy</h1>
-    <p class="quiet">Last updated: 23 December 2026</p>
-  </div>
-
-  <section>
-    <h2>In short</h2>
-    <p>The dates and debt amounts you enter stay on your phone. They are not sent to us or to any other server. There is no account; the app never asks for your name, e-mail or phone number.</p>
-    <p>In the free version an ad from Unity’s ad network LevelPlay is shown at the bottom of the screen, and Unity and the network serving the ad collect the data the ad needs. If you made the one-time purchase, no ad is shown and no ad request is sent.</p>
-  </section>
-
-  <section>
-    <h2>What stays on your phone</h2>
-    <ul>
-      <li>Your service start and end dates, your debt in lira and in foreign currency, your bond and interest settings.</li>
-      <li>The payment list you take from REBUS. If you open REBUS inside the app, the Ministry of National Education’s own page opens and you sign in there yourself. The app does not keep your user name or password and does not send them to us; it only reads the payments table, on your phone. The session is deleted when the page closes.</li>
-      <li>Screenshots you load. They are read on your phone, sent nowhere and not kept.</li>
-      <li>Reminder notifications. The phone schedules them itself; no server sends them.</li>
-      <li>Exchange rates downloaded from the Turkish central bank.</li>
-    </ul>
-    <p>Deleting the app deletes all of it. We hold no copy.</p>
-  </section>
-
-  <section>
-    <h2>What leaves your phone</h2>
-    <p><strong>Exchange rates.</strong> The app downloads the public rate file of the Central Bank of the Republic of Türkiye. As with any internet connection, the bank’s server sees your IP address. Your debt figures are not part of that request.</p>
-    <p><strong>REBUS.</strong> If you open REBUS inside the app, your phone connects directly to the site of the Ministry of National Education (rebus.meb.gov.tr, or e-Devlet if you sign in with it); those sites receive your IP address and the sign-in details you type, as they do in any browser. None of it reaches us. If you use screenshots instead, no such connection is made.</p>
-    <p><strong>Ads.</strong> The free version runs Unity LevelPlay. Unity and the network serving the ad may collect your IP address (to estimate general location), an ID the ad network gives your device and other device and app identifiers, the device’s model, language, screen and connection type, the ads you see and tap, purchase and usage data related to ads, and performance and diagnostic data. They use them to show and measure ads, to keep the service working and to prevent fraud. The debt and service details you enter are not sent to them. Unity is required to protect this data at least to the level described on this page. Unity is a controller of this data in its own right: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s Game Player and App User Privacy Policy</a>.</p>
-    <p><strong>Purchase.</strong> The one-time purchase is handled by Apple. We never see card or payment details; Apple only tells the app that the purchase was made.</p>
-    <p><strong>Support e-mail.</strong> If you write to destek@dyoce.com, your address and message are used only to answer you. An e-mail started from Settings is pre-filled with the app version, the iOS version and the phone model; you see them before sending and can delete them.</p>
-  </section>
-
-  <section>
-    <h2>Your choices about ads</h2>
-    <ul>
-      <li>When setup is done and the main screen first opens, the app shows iPhone’s “Allow tracking” question. If you allow it, the ad network may use the advertising identifier to choose ads for you. If you do not, ads are not personalised.</li>
-      <li>You can change this later on the iPhone under Settings › Privacy &amp; Security › Tracking.</li>
-      <li>If you see an inappropriate ad, tell us in the app under Ayarlar (Settings) › Uygunsuz reklamı bildir (Report an inappropriate ad).</li>
-      <li>The one-time purchase turns ads off entirely.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Who it is for</h2>
-    <p>The app is for adults. It is not directed at anyone under 18 and does not knowingly collect data from them.</p>
-  </section>
-
-  <section>
-    <h2>Your rights</h2>
-    <p>Turkish law no. 6698 (KVKK, article 11), and the GDPR where it applies to you, give you the right to access your data and to have it corrected or deleted. The only data we hold is your e-mail, if you wrote to us; write to the same address to have it deleted. For advertising data contact Unity, and for purchase records Apple.</p>
-  </section>
-
-  <section>
-    <h2>Who is responsible</h2>
-    <p>The app is developed by Cenk Dönmez. Questions: <a href="mailto:destek@dyoce.com">destek@dyoce.com</a></p>
-    <p class="quiet">If this page changes, the date at the top changes. The app is not an official calculation tool and has no tie to the Turkish Ministry of National Education.</p>
-  </section>
-  </div>
-</main>
+<p><a href="../">Özgürlük Sayacı</a></p>
+<h1>Gizlilik politikası</h1>
+<p>Son güncelleme 25 Aralık 2026</p>
+<p><a href="#english">English</a></p>
+<h2>Kısaca</h2>
+<p>Girdiğin tarihler ve borç tutarları yalnız telefonunda durur</p>
+<p>Bize ya da başka bir sunucuya gönderilmez</p>
+<p>Hesap açılmaz</p>
+<p>Ad ve e-posta ve telefon numarası istenmez</p>
+<p>Ücretsiz kullanımda ekranın altında Unity’nin reklam ağı LevelPlay’den bir reklam görünür</p>
+<p>Reklam için gereken veriyi Unity ile reklamı veren ağ toplar</p>
+<p>Tek seferlik ödemeyi yaptıysan reklam gösterilmez ve reklam isteği gönderilmez</p>
+<h2>Telefonunda kalanlar</h2>
+<p>Hizmet başlangıç ve bitiş tarihin</p>
+<p>TL ve döviz borcun</p>
+<p>Senet ve faiz ayarların</p>
+<p>REBUS’tan aldığın ödeme listesi</p>
+<p>Hatırlatma bildirimleri</p>
+<p>Merkez Bankası’ndan indirilen kurlar ve faiz tablosu</p>
+<p>Bildirimleri telefonun kendisi planlar ve bir sunucudan gelmez</p>
+<p>Yüklediğin ekran görüntüleri telefonunda okunur ve bir yere gönderilmez ve saklanmaz</p>
+<p>Uygulamayı silince bunların hepsi silinir</p>
+<p>Bizde kopyası yoktur</p>
+<h3>REBUS’a uygulamanın içinden girersen</h3>
+<p>Millî Eğitim Bakanlığı’nın kendi sayfası açılır ve girişi orada sen yaparsın</p>
+<p>Uygulama kullanıcı adını ve şifreni saklamaz ve bize göndermez</p>
+<p>Yalnız Yapılan Ödemeler tablosunu telefonunda okur</p>
+<p>Sayfa kapanınca oturum silinir</p>
+<h2>Telefonundan çıkanlar</h2>
+<h3>Kur ve yasal faiz</h3>
+<p>Uygulama Merkez Bankası’nın herkese açık kur dosyasını ve faiz tablosunu indirir</p>
+<p>Merkez Bankası’nın sunucusu IP adresini görür</p>
+<p>Borç bilgin bu isteğe eklenmez</p>
+<h3>REBUS</h3>
+<p>REBUS’a uygulamanın içinden girersen telefonun doğrudan rebus.meb.gov.tr adresine bağlanır</p>
+<p>e-Devlet ile girersen e-Devlet’e bağlanır</p>
+<p>Bu siteler IP adresini ve yazdığın giriş bilgilerini alır</p>
+<p>Bu bilgiler bize gelmez</p>
+<p>Ekran görüntüsü yolunu seçersen bu bağlantı kurulmaz</p>
+<h3>Reklam</h3>
+<p>Ücretsiz kullanımda Unity LevelPlay çalışır</p>
+<p>Unity ve reklamı sunan ağ şunları toplayabilir</p>
+<ul>
+<li>Yaklaşık konumu çıkarmak için IP adresin</li>
+<li>Reklam ağının cihazına verdiği kimlik ile cihaz ve uygulama tanımlayıcıları</li>
+<li>Cihazın modeli ve dili ve ekranı ve bağlantı türü</li>
+<li>Gördüğün ve dokunduğun reklamlar</li>
+<li>Reklamla ilgili satın alma ve kullanım verisi</li>
+<li>Performans ve tanılama verisi</li>
+</ul>
+<p>Bunları reklam göstermek ve ölçmek için kullanırlar</p>
+<p>Hizmeti çalışır tutmak ve sahteciliği önlemek için de kullanırlar</p>
+<p>Uygulamaya girdiğin borç ve hizmet bilgileri onlara gitmez</p>
+<p>Unity bu veriyi en az bu sayfada anlatılan düzeyde korumakla yükümlüdür</p>
+<p>Unity bu veriler için kendi adına veri sorumlusudur</p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’nin gizlilik politikası</a></p>
+<h3>Satın alma</h3>
+<p>Tek seferlik ödeme Apple üzerinden yapılır</p>
+<p>Kart ve ödeme bilgilerini görmeyiz</p>
+<p>Apple uygulamaya yalnız satın almanın yapıldığını bildirir</p>
+<h3>Hata kaydı</h3>
+<p>Bu bölüm 1.0.1 sürümünden başlayarak geçerlidir</p>
+<p>Uygulama çökerse ya da bir işi yapamazsa kısa bir teknik kayıt gönderilir</p>
+<p>Örneğin REBUS açılmadığında ya da bir ödeme satırı okunamadığında ya da kur inmediğinde</p>
+<p>Kayıt hata takip hizmeti Sentry’nin Frankfurt’taki sunucusuna gider</p>
+<p>Kayıtta şunlar bulunur</p>
+<ul>
+<li>Hatanın adı ve kodu ve kodun neresinde olduğu</li>
+<li>Kaç satırın okunamadığı gibi sayılar</li>
+<li>Uygulama ve iOS sürümü</li>
+<li>Telefonun modeli ve dili ve bellek durumu</li>
+</ul>
+<p>Kayıtta şunlar bulunmaz</p>
+<ul>
+<li>Borcun ve tarihlerin ve ödemelerin</li>
+<li>Ekran görüntülerin</li>
+<li>REBUS’taki bilgilerin</li>
+<li>Seni ya da telefonunu tanıtan bir numara</li>
+</ul>
+<p>Sentry’nin sunucusu IP adresini görür</p>
+<p>Hata olmadıkça hiçbir şey gönderilmez</p>
+<h3>Destek e-postası</h3>
+<p>destek@dyoce.com adresine yazarsan e-posta adresin ve yazdıkların yalnız sana yanıt vermek için kullanılır</p>
+<p>Ayarlar’dan yazarsan e-postaya uygulama sürümü ve iOS sürümü ve telefon modeli hazır yazılır</p>
+<p>Bunları göndermeden önce görürsün ve istersen silersin</p>
+<h2>Reklam izni</h2>
+<p>Ana ekran ilk açıldığında iPhone izlemeye izin verip vermediğini sorar</p>
+<p>İzin verirsen reklam ağı reklam kimliğini kullanarak sana göre reklam seçebilir</p>
+<p>İzin vermezsen reklamlar kişiselleştirilmez</p>
+<p>Kararını iPhone’da Ayarlar › Gizlilik ve Güvenlik › İzleme bölümünden değiştirebilirsin</p>
+<p>Uygunsuz bir reklam görürsen uygulamada Ayarlar › Uygunsuz reklamı bildir ile bize yaz</p>
+<p>Tek seferlik ödeme reklamı tümüyle kapatır</p>
+<h2>Kimler için</h2>
+<p>Uygulama yetişkinler içindir</p>
+<p>18 yaşından küçüklere yönelik değildir ve onlardan bilerek veri toplanmaz</p>
+<h2>Hakların</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu madde 11 sana verilerine erişme hakkı verir</p>
+<p>Verilerinin düzeltilmesini ve silinmesini de isteyebilirsin</p>
+<p>Bulunduğun ülkede geçerliyse GDPR da aynı hakları verir</p>
+<p>Bize yazdıysan bizde sana ait tek veri e-postandır</p>
+<p>Silinmesini istemek için aynı adrese yazman yeter</p>
+<p>Hata kayıtlarında kimin olduğunu gösteren bir bilgi yoktur</p>
+<p>Reklam verileri için Unity’ye başvurabilirsin</p>
+<p>Satın alma kayıtları için Apple’a başvurabilirsin</p>
+<h2>Sorumlu ve iletişim</h2>
+<p>Uygulamanın geliştiricisi Cenk Dönmez’dir</p>
+<p><a href="mailto:destek@dyoce.com">destek@dyoce.com</a></p>
+<p>Bu sayfa değişirse üstteki tarih değişir</p>
+<p>Uygulama resmî bir hesap aracı değildir</p>
+<p>Millî Eğitim Bakanlığı ile bağı yoktur</p>
+<div lang="en">
+<h1 id="english" style="margin-top:48px">Privacy policy</h1>
+<p>Last updated 25 December 2026</p>
+<h2>In short</h2>
+<p>The dates and debt amounts you enter stay on your phone</p>
+<p>They are not sent to us or to any other server</p>
+<p>There is no account</p>
+<p>The app never asks for your name or e-mail or phone number</p>
+<p>The free version shows an ad from Unity’s ad network LevelPlay at the bottom of the screen</p>
+<p>Unity and the network serving the ad collect the data the ad needs</p>
+<p>If you made the one-time purchase no ad is shown and no ad request is sent</p>
+<h2>What stays on your phone</h2>
+<p>Your service start and end dates</p>
+<p>Your debt in lira and in foreign currency</p>
+<p>Your bond and interest settings</p>
+<p>The payment list you take from REBUS</p>
+<p>Reminder notifications</p>
+<p>The exchange rates and the interest table downloaded from the Turkish central bank</p>
+<p>The phone schedules the reminders itself and no server sends them</p>
+<p>Screenshots you load are read on your phone and sent nowhere and not kept</p>
+<p>Deleting the app deletes all of it</p>
+<p>We hold no copy</p>
+<h3>If you open REBUS inside the app</h3>
+<p>The Ministry of National Education’s own page opens and you sign in there yourself</p>
+<p>The app does not keep your user name or password and does not send them to us</p>
+<p>It only reads the payments table on your phone</p>
+<p>The session is deleted when the page closes</p>
+<h2>What leaves your phone</h2>
+<h3>Exchange rates and legal interest</h3>
+<p>The app downloads the public rate file and interest table of the Turkish central bank</p>
+<p>The bank’s server sees your IP address</p>
+<p>Your debt figures are not part of that request</p>
+<h3>REBUS</h3>
+<p>If you open REBUS inside the app your phone connects directly to rebus.meb.gov.tr</p>
+<p>If you sign in with e-Devlet it connects to e-Devlet</p>
+<p>Those sites receive your IP address and the sign-in details you type</p>
+<p>None of it reaches us</p>
+<p>If you use screenshots instead no such connection is made</p>
+<h3>Ads</h3>
+<p>The free version runs Unity LevelPlay</p>
+<p>Unity and the network serving the ad may collect the following</p>
+<ul>
+<li>Your IP address to estimate general location</li>
+<li>An ID the ad network gives your device and other device and app identifiers</li>
+<li>The device’s model and language and screen and connection type</li>
+<li>The ads you see and tap</li>
+<li>Purchase and usage data related to ads</li>
+<li>Performance and diagnostic data</li>
+</ul>
+<p>They use them to show and measure ads</p>
+<p>They also use them to keep the service working and to prevent fraud</p>
+<p>The debt and service details you enter are not sent to them</p>
+<p>Unity is required to protect this data at least to the level described on this page</p>
+<p>Unity is a controller of this data in its own right</p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy policy</a></p>
+<h3>Purchase</h3>
+<p>The one-time purchase is handled by Apple</p>
+<p>We never see card or payment details</p>
+<p>Apple only tells the app that the purchase was made</p>
+<h3>Error reports</h3>
+<p>This section applies from version 1.0.1</p>
+<p>If the app crashes or cannot do something it sends a short technical report</p>
+<p>For example when REBUS does not open or a payment row cannot be read or the rate does not download</p>
+<p>The report goes to the error tracking service Sentry on its server in Frankfurt</p>
+<p>The report holds</p>
+<ul>
+<li>The error’s name and code and where in the code it happened</li>
+<li>Counts such as how many rows could not be read</li>
+<li>The app and iOS versions</li>
+<li>The phone’s model and language and memory state</li>
+</ul>
+<p>The report does not hold</p>
+<ul>
+<li>Your debt or dates or payments</li>
+<li>Your screenshots</li>
+<li>Anything in REBUS</li>
+<li>Any number that identifies you or your phone</li>
+</ul>
+<p>Sentry’s server sees your IP address</p>
+<p>Nothing is sent unless something goes wrong</p>
+<h3>Support e-mail</h3>
+<p>If you write to destek@dyoce.com your address and message are used only to answer you</p>
+<p>An e-mail started from Settings is pre-filled with the app version and the iOS version and the phone model</p>
+<p>You see them before sending and can delete them</p>
+<h2>Tracking permission</h2>
+<p>When the main screen first opens iPhone asks whether you allow tracking</p>
+<p>If you allow it the ad network may use the advertising identifier to choose ads for you</p>
+<p>If you do not allow it ads are not personalised</p>
+<p>You can change this on the iPhone under Settings › Privacy &amp; Security › Tracking</p>
+<p>To report an inappropriate ad use Ayarlar › Uygunsuz reklamı bildir in the app</p>
+<p>The one-time purchase turns ads off entirely</p>
+<h2>Who it is for</h2>
+<p>The app is for adults</p>
+<p>It is not directed at anyone under 18 and does not knowingly collect data from them</p>
+<h2>Your rights</h2>
+<p>Turkish law no 6698 article 11 gives you the right to access your data</p>
+<p>You can also ask to have it corrected or deleted</p>
+<p>The GDPR gives you the same rights where it applies to you</p>
+<p>If you wrote to us the only data of yours we hold is your e-mail</p>
+<p>Write to the same address to have it deleted</p>
+<p>Error reports hold nothing that says whose they are</p>
+<p>For advertising data contact Unity</p>
+<p>For purchase records contact Apple</p>
+<h2>Who is responsible</h2>
+<p>The app is developed by Cenk Dönmez</p>
+<p><a href="mailto:destek@dyoce.com">destek@dyoce.com</a></p>
+<p>If this page changes the date at the top changes</p>
+<p>The app is not an official calculation tool</p>
+<p>It has no tie to the Turkish Ministry of National Education</p>
+</div>
 </body>
 </html>
